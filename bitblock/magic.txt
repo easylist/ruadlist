@@ -3,10 +3,11 @@
 !
 ! косметические правила и скриплеты
 ! news
-libertycity.*,vgtimes.*##+js(href-sanitizer, [href*="url=https"], ?url)
-libertycity.*,vgtimes.*##+js(prevent-setTimeout, ad_fullscreen_shown)
 shelter.in.ua##[data-ad-slot]
 uakino-hd.com##body:not(#id):style(padding-top: 0 !important)
+igromania.ru##html.is-mobile [class^="MaterialsManufacturerPage_infiniteWrap"] > div[class^="InfiniteScrollWrap_content"] > div[style^="margin-bottom:"] ~ div[style^="margin-bottom:"]
+libertycity.*,vgtimes.*##+js(href-sanitizer, [href*="url=https"], ?url)
+libertycity.*,vgtimes.*##+js(prevent-setTimeout, ad_fullscreen_shown)
 !
 euroauto.ru##.ad__badges
 7kanal.co.il##.banner-top
