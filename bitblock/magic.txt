@@ -6,6 +6,7 @@
 shelter.in.ua##[data-ad-slot]
 uakino-hd.com##body:not(#id):style(padding-top: 0 !important)
 igromania.ru##html.is-mobile [class^="MaterialsManufacturerPage_infiniteWrap"] > div[class^="InfiniteScrollWrap_content"] > div[style^="margin-bottom:"] ~ div[style^="margin-bottom:"]
+yummyani.me##img[src^="/assets/AdBlock"]
 libertycity.*,vgtimes.*##+js(href-sanitizer, [href*="url=https"], ?url)
 libertycity.*,vgtimes.*##+js(prevent-setTimeout, ad_fullscreen_shown)
 !
@@ -55,6 +56,7 @@ profinance.ru##main.markets-layout > .content-grid > aside
 ! news
 ?from=$document,xmlhttprequest,removeparam=from,domain=libertycity.net|libertycity.ru|vedomosti.ru|vgtimes.com|vgtimes.ru
 ||digitalcaramel.com/caramel.sdk.js
+||yummyani.me/assets/AdBlock
 !
 ?source=liveball.$popup,domain=liveball.im|liveball.sx
 ||cdn.lbs.pw/st/
