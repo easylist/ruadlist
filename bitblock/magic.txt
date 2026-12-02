@@ -3,60 +3,24 @@
 !
 ! косметические правила и скриплеты
 ! news
+tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
 computerra.ru##.banner-top
 edimdoma.ru##.mainGrid > nav.relative
+tproger.ru##.tp-layout-new > div:empty
+tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
+tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
+tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
 shelter.in.ua##[data-ad-slot]
 edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
 edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
 edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
+tproger.ru##aside ~ div:empty
 uakino-hd.com##body:not(#id):style(padding-top: 0 !important)
 meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(> em > a[href^="https://naruzhu.click/"])
 igromania.ru##html.is-mobile [class^="MaterialsManufacturerPage_infiniteWrap"] > div[class^="InfiniteScrollWrap_content"] > div[style^="margin-bottom:"] ~ div[style^="margin-bottom:"]
 yummyani.me##img[src^="/assets/AdBlock"]
 libertycity.*,vgtimes.*##+js(href-sanitizer, [href*="url=https"], ?url)
 libertycity.*,vgtimes.*##+js(prevent-setTimeout, ad_fullscreen_shown)
-!
-euroauto.ru##.ad__badges
-7kanal.co.il##.banner-top
-rutube.ru##.cookie-snackbar-module__snackbar
-oil-club.ru##.extendedAd
-oil-club.ru##.extendedAdRow
-popcornnews.ru##.horizontal-banner
-profinance.ru##.middle > .right
-profinance.ru##.press-inline-ad
-rutube.ru##.promocode-disable-ad-24hours-topline-banner-module__wrapper
-7kanal.co.il##.taboola
-popcornnews.ru##.vertical-banner
-rutube.ru##.wdp-system-notifications-toaster-module__root
-2gis.ru,2gis.*###vpn-popup
-oil-club.ru##[data-blocktitle^="Реклама"]
-oil-club.ru##[data-ips-ad]
-gamegpu.com,overclockers.ua##a[href*="://allo.ua/"]:style(pointer-events: none !important; color: inherit !important)
-gamegpu.com,overclockers.ua##a[href*="://citrus.ua/"]:style(pointer-events: none !important; color: inherit !important)
-gamegpu.com,overclockers.ua##a[href*="://click.ua/"]:style(pointer-events: none !important; color: inherit !important)
-gamegpu.com,overclockers.ua##a[href*="://comfy.ua/"]:style(pointer-events: none !important; color: inherit !important)
-gamegpu.com,overclockers.ua##a[href*="://elmir.ua/"]:style(pointer-events: none !important; color: inherit !important)
-gamegpu.com,overclockers.ua##a[href*="://epicentrk.ua/"]:style(pointer-events: none !important; color: inherit !important)
-gamegpu.com,overclockers.ua##a[href*="://ktc.ua/"]:style(pointer-events: none !important; color: inherit !important)
-gamegpu.com,overclockers.ua##a[href*="://microtron.ua/"]:style(pointer-events: none !important; color: inherit !important)
-profinance.ru##a[href*="?erid="]
-gamegpu.com,overclockers.ua##a[href*="foxtrot.com.ua/"]:style(pointer-events: none !important; color: inherit !important)
-profinance.ru##aside[aria-label="Реклама"]
-radio.yandex.ru##div[class^="DefaultLayout-module-scss-module_"][class$="_bottomBar"] > aside
-igromania.ru#?#div[class^="Sidebar_sidebar_list_"] > .knb-card:-abp-has(> .knb-card--footer [class*="CategoryLabel_partner_"])
-www.avito.ru##div[class^="ads-_"]
-kinozal.cloudns.nz##div[style="position: absolute; z-index: 99999"]
-igromania.ru##html.is-mobile div[class^="InTextTableOfContents_floatingButtonWrapper_"]
-liveball.*##+js(prevent-addEventListener, click, excluded)
-liveball.sx,liveball.*##.home-hero__chips
-liveball.sx,liveball.*##.home-seo
-liveball.sx,liveball.*##a[onclick][target="_blank"]
-liveball.sx,liveball.*##body > a[href][target="_blank"]
-liveball.sx,liveball.*##body > div[id]:not([class]):not([style])
-liveball.sx,liveball.*##body > div[id][class][style^="display:"][style*="block"]
-liveball.sx,liveball.*#?#.mt-panel-card:-abp-has(> a[target="_blank"])
-liveball.sx,liveball.*#?#.sm-card:-abp-has(> a[target="_blank"])
-profinance.ru##main.markets-layout > .content-grid > aside
 !
 ! сетевые правила
 ! news
@@ -66,17 +30,9 @@ profinance.ru##main.markets-layout > .content-grid > aside
 ||digitalcaramel.com/caramel.sdk.js
 ||libertycity.*/img/bg-web-
 ||liveball.*/vast$xmlhttprequest
+||tproger.ru/_tp/$xmlhttprequest
 ||ufouxbwn.com^$third-party
 ||ussp.io^$third-party
 ||vgtimes.ru/*?zones=$xmlhttprequest
 ||webmedxml.com^$third-party
 ||yummyani.me/assets/AdBlock
-!
-?source=liveball.$popup,domain=liveball.im|liveball.sx
-||cdn.lbs.pw/st/
-||lbs.pw/liveball/img/bc/
-||lbs.pw/liveball/img/brand
-||profinance.ru/*/embed.js
-||profinance.ru/adv/
-||profinance.ru/js/pf_hb.js
-||profinance.ru/js/tgbnr.js
