@@ -28,6 +28,8 @@ libertycity.*,vgtimes.*##+js(prevent-setTimeout, ad_fullscreen_shown)
 !
 ! сетевые правила
 ! news
+/endpoints/materials/otvetai*.$~third-party,xmlhttprequest
+/plugins/kinobalancer/assets/front/vdeos/otvetai$media,~third-party
 ?from=$document,xmlhttprequest,removeparam=from,domain=libertycity.net|libertycity.ru|vedomosti.ru|vgtimes.com|vgtimes.ru
 ||adsveliodev.net^$third-party
 ||campaigns.computerra.ru/
