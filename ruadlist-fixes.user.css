@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name           RU AdList CSS Fixes
-@version        0.20261128.1616
+@version        0.20261203.1730
 @namespace      ruadlist/ru-adlist-css-fixes
 @homepageURL    https://forums.lanik.us/viewforum.php?f=102
 @supportURL     https://forums.lanik.us/viewforum.php?f=102
@@ -2218,8 +2218,9 @@
     a[href*="://brain.com.ua/"], a[href*="://citrus.ua/"], 
     a[href*="://click.ua/"], a[href*="://comfy.ua/"], a[href*="://compx.ua/"], 
     a[href*="://elmir.ua/"], a[href*="://epicentrk.ua/"], a[href*="://ktc.ua/"], 
-    a[href*="://microtron.ua/"], a[href*="://rozetka.com.ua/"], 
-    a[href*="://telemart.ua/"], a[href*="foxtrot.com.ua/"] {
+    a[href*="://microtron.ua/"], a[href*="://msi.gm/"], 
+    a[href*="://rozetka.com.ua/"], a[href*="://telemart.ua/"], 
+    a[href*="foxtrot.com.ua/"] {
         pointer-events: none !important;
         color: inherit !important
     }
@@ -3973,17 +3974,6 @@
 @-moz-document domain("patrioty.org.ua") {
     footer {
         margin: 0 !important
-    }
-}
-
-@-moz-document
-  domain("pb.wtf"),
-  domain("pirat.one"),
-  domain("piratbit.fun"),
-  domain("piratbit.org"),
-  domain("piratbit.top") {
-    div[class^="raleas-navbar"] .ad + .ad ~ .all_it {
-        left: -206px !important
     }
 }
 
