@@ -3,45 +3,6 @@
 !
 ! косметические правила и скриплеты
 ! news
-vkplay.ru###eva-subnav-alabuga
-cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top###main_content > a[href^="/oxita/"]
-cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top###main_content > div > a[href^="/oxita/"]
-tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
-computerra.ru##.banner-top
-edimdoma.ru##.mainGrid > nav.relative
-cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.mains > div > a[href^="/oxita/"]
-cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.top_menu:last-child > .menu__drop > li > a[href^="/oxita/"]
-tproger.ru##.tp-layout-new > div:empty
-tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
-tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
-tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
-shelter.in.ua##[data-ad-slot]
-edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
-edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
-edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
-tproger.ru##aside ~ div:empty
-uakino-hd.com##body:not(#id):style(padding-top: 0 !important)
-meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(> em > a[href^="https://naruzhu.click/"])
-igromania.ru##html.is-mobile [class^="MaterialsManufacturerPage_infiniteWrap"] > div[class^="InfiniteScrollWrap_content"] > div[style^="margin-bottom:"] ~ div[style^="margin-bottom:"]
-yummyani.me##img[src^="/assets/AdBlock"]
-libertycity.*,vgtimes.*##+js(href-sanitizer, [href*="url=https"], ?url)
-libertycity.*,vgtimes.*##+js(prevent-setTimeout, ad_fullscreen_shown)
 !
 ! сетевые правила
 ! news
-/6kqkl?$third-party,xmlhttprequest
-/endpoints/materials/otvetai*.$~third-party,xmlhttprequest
-/plugins/kinobalancer/assets/front/vdeos/otvetai$media,~third-party
-?from=$document,xmlhttprequest,removeparam=from,domain=libertycity.net|libertycity.ru|vedomosti.ru|vgtimes.com|vgtimes.ru
-||adsveliodev.net^$third-party
-||campaigns.computerra.ru/
-||digitalcaramel.com/caramel.sdk.js
-||libertycity.*/img/bg-web-
-||liveball.*/vast$xmlhttprequest
-||rusradio.ru/static/a7-widget.js
-||tproger.ru/_tp/$xmlhttprequest
-||ufouxbwn.com^$third-party
-||ussp.io^$third-party
-||vgtimes.ru/*?zones=$xmlhttprequest
-||webmedxml.com^$third-party
-||yummyani.me/assets/AdBlock
