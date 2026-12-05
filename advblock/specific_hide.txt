@@ -5170,8 +5170,6 @@ prgazeta.ru##.vk-group
 gdz-putina.fun##.vk_show
 ~id.vk.ru,vk.com,vk.ru,vkvideo.ru##.vkuiBanner__host
 vkvideo.ru##.vkuiBanner__host + div[style^="--vkit_internal--spacing_gap_size:"]
-vk.com,vk.ru#?#.vkuiInternalGroup--mode-card > [role="feed"] > article:-abp-has(> [data-post-id] [data-testid="post-header"] > div:nth-child(2) > div + div > div span[data-role])
-vk.com,vk.ru#?#.vkuiInternalGroup--mode-card > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 yapx.ru##.vlDxyyFUTdjDdXmIBPxWDa
 spletnik.ru##.vms_article_parent a[href*="utm_"]
 megaresheba.ru##.vopros-block
@@ -7323,6 +7321,8 @@ point.md#?#div[class]:-abp-has(> a[href*="://sales.simpals.com/"][href*="banner"
 spafilms.me#?#div[class]:-abp-has(> a[title] > div[class])
 drive2.ru#?#div[class]:-abp-has(> div > .drom-logo)
 searchengines.guru#?#div[class]:-abp-has(> div[id][align="center"])
+vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
+vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
 ytvideo.ru##div[class][data-aid]
 mk.ru,prnt.sc##div[class][style*="important"]
 rlocman.ru##div[class][style="background-color:#fcfcee;padding:10px"]
