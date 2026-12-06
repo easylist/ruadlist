@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name           RU AdList CSS Fixes
-@version        0.20261203.1730
+@version        0.20261206.1155
 @namespace      ruadlist/ru-adlist-css-fixes
 @homepageURL    https://forums.lanik.us/viewforum.php?f=102
 @supportURL     https://forums.lanik.us/viewforum.php?f=102
@@ -4156,6 +4156,15 @@
     }
     #container {
         top: auto !important
+    }
+}
+
+@-moz-document domain("profinance.ru") {
+    .andromeda-spread {
+        all: inherit !important
+    }
+    .page-shell {
+        padding-top: 0 !important
     }
 }
 
