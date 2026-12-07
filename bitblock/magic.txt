@@ -3,20 +3,29 @@
 !
 ! косметические правила и скриплеты
 ! news
+defence-ua.com##+js(remove-node-text, script, "Shadow)
 profinance.ru##.andromeda-crown
 profinance.ru##.andromeda-spread:style(all: inherit !important)
+sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
 rknweb.ru##.btn-help
 byxatab.org##.ggkod-side-topup
+defence-ua.com##.mdtextad
 profinance.ru##.page-shell:style(padding-top: 0 !important)
 profinance.ru##[aria-label^="Реклама"]
+sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
+sb##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
+sb##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
 mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
 anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
+mail.yandex.*##[id^="js-mail-"][id$="-content-header"] > div ~ div:not([data-testid]):style(min-height: 0 !important; margin-top: unset !important)
+mail.yandex.*##div[class^="PageLayout-m__body-"] [data-testid="layout-main"] ~ div:not(:empty):style(display: none !important)
 sosalkino.guru,sosalkino.*##.jvpn-banner
 !
 ! сетевые правила
 ! news
+/^https?://(?:www\.)?u-news\.com\.ua/[0-9a-f]{10}\.js\?[0-9]\.[0-9]+$/$script
 ||digitalcaramel.com^$third-party
 ||profinance.ru/aspnet/ads/
 ||profinance.ru/aspnet/assets/andromeda/
