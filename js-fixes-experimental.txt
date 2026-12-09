@@ -866,6 +866,11 @@ tass.ru##+js(set-constant, Object.prototype.autoPlay, {})
 tass.ru##[class^="LoopChannelPlayer_wrapper_"] > [role="presentation"]
 tass.ru##[class^="LoopChannelPlayer_wrapper_"] [class^="Centered_box_"]
 !
+! Techora
+techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
+techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
+techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]
+!
 ! Top Torrentov - torrentov.top
 ! List: 5pornotorrent.net,asiantor.top,cospuri.top,domaha.tv,domahatv.com,domahi.com,domahi.net,ero-torrent.net,forumosexe.top,hottorrent.org,loveporno.net,lovetorrent.net,myporno.top,porevotorrent.net,pornoclassic.top,pornomagnet.top,pornopirat.top,pornospeed.net,pornotorrent.net,pornotorrent.top,pornotrack.net,sex-torrent.net,sexilab.net,sexitorrent.com,sextor.org,sextorrent.top,siterips.top,sukebei.top,torrentic.top,torrentico.top,trahtorrent.net,tubetorrent.net,xtorrent.net,xxx-torrent.net,xxxrip.net,xxxtor.net,xxxtorrent.net
 com,net,org,top,tv##a[href*="/sim/go.php"][onclick^="window.open"][onclick*="/opentorrent/"]:remove-attr(href)
