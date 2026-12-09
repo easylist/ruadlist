@@ -2644,6 +2644,7 @@ mail.ru##iframe[src*="://limg.imgsmail.ru/informers/vk-slides/mailru."]
 cloud.mail.ru##iframe[src^="https://o2.mail.ru/"] ~ div [data-qa-id="publish"]
 !
 ! - Yandex -
+market.yandex.ru###HeaderDesktop:style(margin-top: 0 !important)
 yandex.by,yandex.kz,yandex.ru,yandex.uz###bk-container
 yandex.by,yandex.kz,yandex.ru,yandex.uz###search-result > [data-fast-name="multiusurveys"]
 yandex.by,yandex.kz,yandex.ru,yandex.uz###yabro-strip-element
@@ -2658,6 +2659,7 @@ yandex.by,yandex.kz,yandex.ru,yandex.uz##.NewYearCursors
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.PreventionFeature
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.RequestMeta
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.RknPrevention
+market.yandex.ru#?#.SerpLayout > [id*="serpLayout"]:-abp-has(> [data-apiary-widget-name] > [data-zone-name="madvIncut"])
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.SplashscreenDefault-DeclineButtonOuter
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.Warning_type_roskomnadzor
 yandex.by,yandex.kz,yandex.ru,yandex.uz##.adv_pos_popup
@@ -2680,12 +2682,14 @@ yandex.by,yandex.kz,yandex.ru,yandex.uz##.internal-stripe
 ya.ru##.link-bro
 yandex.by,yandex.kz,yandex.ru,yandex.uz##.link[href*="homeset.xpi"]
 yandex.by,yandex.kz,yandex.ru,yandex.uz##.link[href^="//home.yandex."]
+market.yandex.ru##.main > noindex:first-of-type
 yandex.by,yandex.kz,yandex.ru,yandex.uz##.map-controls__group > .suggested-user-view
 ya.ru##.market-banner
 yandex.by,yandex.kz,yandex.ru,yandex.uz##.meteum-promo
 dzen.ru##.mg-survey
 ya.ru##.mini-suggest__additional
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.misspell_bottom_yes
+market.yandex.ru##.n-entrypoint-carousel
 ya.ru##.new-year-promo
 dzen.ru##.news-advert-layout-column__app-qrcode
 dzen.ru##.news-sticky__inner > div > div:not([id])
@@ -2732,9 +2736,14 @@ yandex.by,yandex.kz,yandex.ru,yandex.uz##[class*="desk-notif-card"] > a[href*="/
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##[class*="header"] > .yaplus
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##[class^="alice-fab"]
 dzen.ru##[class^="dzen-desktop--marketing-snackbar"]
+market.yandex.ru##[data-apiary-widget-name*="/RecomMediaAdv"]
+market.yandex.ru##[data-apiary-widget-name*="monetize/"]
+market.yandex.ru##[data-auto="banner-ad-label"]
 yandex.by,yandex.kz,yandex.ru,yandex.uz##[data-bem*="search-select-promo"]
 igromir.yandex.ru##[data-block-type="postBanner"]
+market.yandex.ru##[id="/content/footer/appPromoLoader"]
 ya.ru##a[class*="doodle-link"]
+market.yandex.ru##a[href^="//sovetnik.yandex.ru/"][href*="utm_campaign"]
 afisha.yandex.ru,afisha.yandex.*##.adfox_type_branding
 afisha.yandex.ru,afisha.yandex.*##.sidebar__yabs
 afisha.yandex.ru,afisha.yandex.*##.yabs_type_banners
@@ -2785,6 +2794,15 @@ dzen.ru##div[class^="dzen-desktop--trends-entry-"]
 dzen.ru##div[class^="feed-scrolling-snackbar__container"]
 dzen.ru##div[class^="float-interview__float-"]
 ya.ru##div[class^="search"][class$="_doodle"]
+market.yandex.ru##div[data-apiary-widget-name="@MarketNode/EntryPointPopup"]
+market.yandex.ru##div[data-apiary-widget-name="@marketfront/MediaCarousel"]
+market.yandex.ru##div[data-apiary-widget-name="@marketplace/WebimChat"]
+market.yandex.ru##div[data-apiary-widget-name^="@"][data-apiary-widget-name*="Promo"]:not([data-apiary-widget-name*="Promocode"]):not([data-apiary-widget-name*="PromoCode"])
+market.yandex.ru##div[data-zone-name="Upsale"]
+market.yandex.ru##div[data-zone-name="plusPromo"]
+market.yandex.ru##div[data-zone-name="promoSection"]
+market.yandex.ru##div[data-zone-name="vendorProductLinePromo"]
+market.yandex.ru##div[id$="recommendationRoll"]
 dzen.ru##div[id] > #popup
 dzen.ru#?#div[id] > div[id]:-abp-has(> div[style="visibility: visible;"])
 yandex.by,yandex.kz,yandex.ru,yandex.uz##div[id^="BlogPost"][data-state*="/promo/popup/"]
@@ -2802,23 +2820,6 @@ mail.yandex.ru,mail.yandex.*##div[class*="MobileAppPromo-"]
 mail.yandex.ru,mail.yandex.*##div[class^="Banner-m__root"]
 mail.yandex.ru,mail.yandex.*##div[class^="SpaceInformer-m_"] > a.Orb-Button_view_brand
 ya.ru##main > div > div[data-hydration-id]
-market.yandex.ru,market.yandex.*##.main > noindex:first-of-type
-market.yandex.ru,market.yandex.*##.n-entrypoint-carousel
-market.yandex.ru,market.yandex.*##[data-apiary-widget-name*="/RecomMediaAdv"]
-market.yandex.ru,market.yandex.*##[data-apiary-widget-name*="monetize/"]
-market.yandex.ru,market.yandex.*##[data-auto="banner-ad-label"]
-market.yandex.ru,market.yandex.*##[id="/content/footer/appPromoLoader"]
-market.yandex.ru,market.yandex.*##a[href^="//sovetnik.yandex.ru/"][href*="utm_campaign"]
-market.yandex.ru,market.yandex.*##div[data-apiary-widget-name="@MarketNode/EntryPointPopup"]
-market.yandex.ru,market.yandex.*##div[data-apiary-widget-name="@marketfront/MediaCarousel"]
-market.yandex.ru,market.yandex.*##div[data-apiary-widget-name="@marketplace/WebimChat"]
-market.yandex.ru,market.yandex.*##div[data-apiary-widget-name^="@"][data-apiary-widget-name*="Promo"]:not([data-apiary-widget-name*="Promocode"]):not([data-apiary-widget-name*="PromoCode"])
-market.yandex.ru,market.yandex.*##div[data-zone-name="Upsale"]
-market.yandex.ru,market.yandex.*##div[data-zone-name="plusPromo"]
-market.yandex.ru,market.yandex.*##div[data-zone-name="promoSection"]
-market.yandex.ru,market.yandex.*##div[data-zone-name="vendorProductLinePromo"]
-market.yandex.ru,market.yandex.*##div[id$="recommendationRoll"]
-market.yandex.ru,market.yandex.*#?#.SerpLayout > [id*="serpLayout"]:-abp-has(> [data-apiary-widget-name] > [data-zone-name="madvIncut"])
 meteum.ai,yandex.ru,yandex.*##div[class*="AppPromo"][class*="_container_"]
 meteum.ai,yandex.ru,yandex.*##footer > [class^="AppFooterLinks_links_"] > div:last-child
 metrika.yandex.ru,metrika.yandex.*##body > .metrika-app
