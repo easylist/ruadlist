@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name           RU AdList CSS Fixes
-@version        0.20261209.1039
+@version        0.20261210.1211
 @namespace      ruadlist/ru-adlist-css-fixes
 @homepageURL    https://forums.lanik.us/viewforum.php?f=102
 @supportURL     https://forums.lanik.us/viewforum.php?f=102
@@ -5450,9 +5450,9 @@
     .page-content > div[id]:not(#header-info-bg):empty, .top-banner-container, 
     .underheader-superbanner-wrapper, 
     a[href^="https://kinopoisk.ru/special/"][href*="utm_campaign="], 
-    aside.dialog, div[class*="__EPaSo"], div[class^="styles_themeTopBanner"], 
-    div[class^="toaster-container"], div[data-type="teaserspec"], 
-    div[id*="_superbanner_"] {
+    aside.dialog, div[class*="__EPaSo"], 
+    div[class^="styles_"][class*="opBanner"], div[class^="toaster-container"], 
+    div[data-type="teaserspec"], div[id*="_superbanner_"] {
         display: none !important
     }
     .page-content > #header-info-bg + div[id]:not([class]), 
