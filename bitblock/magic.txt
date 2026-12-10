@@ -6,7 +6,7 @@
 www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
 techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
 fcportables.com##+js(aost, Document.prototype.createElement, inlineScript)
-www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, [disableremoteplayback])
+www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
 defence-ua.com##+js(remove-node-text, script, "Shadow)
 techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
 profinance.ru##.andromeda-crown
