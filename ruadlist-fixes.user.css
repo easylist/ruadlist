@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name           RU AdList CSS Fixes
-@version        0.20261210.1211
+@version        0.20261210.1450
 @namespace      ruadlist/ru-adlist-css-fixes
 @homepageURL    https://forums.lanik.us/viewforum.php?f=102
 @supportURL     https://forums.lanik.us/viewforum.php?f=102
@@ -1262,6 +1262,19 @@
   domain("yummyanime.best") {
     .wrap {
         padding-top: 0 !important
+    }
+}
+
+@-moz-document
+  domain("cinemator.top"),
+  domain("pb.wtf"),
+  domain("pirat.one"),
+  domain("piratbit.fun"),
+  domain("piratbit.icu"),
+  domain("piratbit.org"),
+  domain("piratbit.top") {
+    [jssor-slider] {
+        max-width: 100% !important
     }
 }
 
