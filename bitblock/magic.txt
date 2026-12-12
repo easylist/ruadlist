@@ -9,6 +9,7 @@ www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|time
 knigavuhe.org##+js(remove-node-text, script, "Shadow)
 knigavuhe.org##.-recreativ
 gamegpu.com##.vendor-banner-container
+2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
 ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
 ya.ru,yandex.ru,yandex.*##.DirectFeature
