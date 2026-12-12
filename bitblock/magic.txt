@@ -15,54 +15,6 @@ ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
 ya.ru,yandex.ru,yandex.*##.DirectFeature
 ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 !
-techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
-fcportables.com##+js(aost, Document.prototype.createElement, inlineScript)
-defence-ua.com##+js(remove-node-text, script, "Shadow)
-techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
-profinance.ru##.andromeda-crown
-profinance.ru##.andromeda-spread:style(all: inherit !important)
-sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
-cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.b-main__new > div > a[href^="/oxita/"]
-gazeta.press,gazeta.ru##.b_footer_popup_widgets
-livacha.com##.bottom-0[title*="реклам"]
-rknweb.ru##.btn-help
-byxatab.org##.ggkod-side-topup
-cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.l-content > div > a[target="_blank"] > img
-defence-ua.com##.mdtextad
-profinance.ru##.page-shell:style(padding-top: 0 !important)
-allboxing.ru##.side-slot
-allboxing.ru##.strip-wide
-techora.ru##[aria-label="Установить приложение"]
-profinance.ru##[aria-label^="Реклама"]
-techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]
-techora.ru##[data-house-slot]
-cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##[jssor-slider]:style(max-width: 100% !important)
-sovsport.ru##a[href^="/goto/"]
-sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
-sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
-sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
-2ip.ua##div[class*="adsense"]
-mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
-vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
-vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
-promokod.pikabu.ru##div[class^="_banner_"]
-sportsdzen.ru##div[class^="news-"][class*="_banner"]
-anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
-www.kinopoisk.ru##div[class^="styles_"][class*="opBanner"]
-livacha.com##div[id^="adv-"]
-mail.yandex.*##[id^="js-mail-"][id$="-content-header"] > div ~ div:not([data-testid]):style(min-height: 0 !important; margin-top: unset !important)
-mail.yandex.*##div[class^="PageLayout-m__body-"] [data-testid="layout-main"] ~ div:not(:empty):style(display: none !important)
-sosalkino.guru,sosalkino.*##.jvpn-banner
-!
 ! сетевые правила
 ! news
 /akod0p?$third-party,xmlhttprequest
-!
-$document,removeparam=socialAlias,domain=www.kinopoisk.ru
-$removeparam=ref2,domain=sports.ru
-/^https?://(?:www\.)?u-news\.com\.ua/[0-9a-f]{10}\.js\?[0-9]\.[0-9]+$/$script
-||adlook.online^$third-party
-||digitalcaramel.com^$third-party
-||profinance.ru/aspnet/ads/
-||profinance.ru/aspnet/assets/andromeda/
-||techora.ru/api/display/offer?
