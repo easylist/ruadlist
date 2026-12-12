@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: RU AdList: Counters
-! Last modified: Thu, 10 Dec 2026 11:35:00 +0000
+! Last modified: Sat, 12 Dec 2026 11:42:30 +0000
 ! Expires: 1 days (фильтр обновляется автоматически каждые 24 часа)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1352,7 +1352,7 @@ ya.*,yandex.*##.DirectSnippet:style(display: none !important)
 ya.*,yandex.*##.dist-stripe:style(display: none !important)
 ya.*,yandex.*##.ImagesViewer-LayoutSideblock div[class$="-Card"] ~ div[class*="-Card "]:style(display: none !important)
 ya.*,yandex.*##.RsyaOrganic:style(display: none !important)
-ya.*,yandex.*##.SerpListFeature > .SearchBlock ~ :not(.SearchBlock):style(display: none !important)
+ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
 ya.*,yandex.*##.VideoViewer div[class*="_placement_"]:style(display: none !important)
 ya.*,yandex.*##[class*="video"] div[class*="-Direct_placement_"]:style(display: none !important)
 ya.*,yandex.*##[id][aria-label] > [class*="_card"]:has(> div > div > [data-event-required]):style(display: none !important)

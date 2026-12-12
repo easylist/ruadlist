@@ -9,6 +9,10 @@ www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|time
 knigavuhe.org##+js(remove-node-text, script, "Shadow)
 knigavuhe.org##.-recreativ
 gamegpu.com##.vendor-banner-container
+ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
+ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
+ya.ru,yandex.ru,yandex.*##.DirectFeature
+ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 !
 techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
 fcportables.com##+js(aost, Document.prototype.createElement, inlineScript)
