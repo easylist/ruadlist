@@ -3,13 +3,18 @@
 !
 ! косметические правила и скриплеты
 ! news
+mult-fan.tv###RKN
+russianfood.com###bigBanner
 www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
 www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
 knigavuhe.org##+js(remove-node-text, script, "Shadow)
 knigavuhe.org##.-recreativ
+comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
+hibiny.ru##.lenta_pca
 gamegpu.com##.vendor-banner-container
 2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
+russianfood.com##img[src*="/images/blg."]
 ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
 ya.ru,yandex.ru,yandex.*##.DirectFeature
@@ -17,4 +22,12 @@ ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 !
 ! сетевые правила
 ! news
+$removeparam=ref,domain=russianfood.com
+$removeparam=token,domain=russianfood.com
 /akod0p?$third-party,xmlhttprequest
+||cdn.nemedia.codes/js/player/*/main.js
+||hibiny.ru/js/adfox_
+||hibiny.ru/js/scripts_floorad.js
+||russianfood.com/*/ad_banner_
+||russianfood.com/images/blg.
+||russianfood.com/rt/rt_all.js
