@@ -7,6 +7,7 @@ mult-fan.tv###RKN
 russianfood.com###bigBanner
 www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
 knigavuhe.org##+js(remove-node-text, script, "Shadow)
 knigavuhe.org##.-recreativ
