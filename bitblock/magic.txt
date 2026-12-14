@@ -15,15 +15,29 @@ snob.ru##.article__content__bottom-ad
 comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
 snob.ru##.in-content-ad-slot
 hibiny.ru##.lenta_pca
+livejournal.com##.rb-post__after-banner
+livejournal.com##.rb-post__aside-banner
 ya.ru##.rythm-feed-ssr
 gamegpu.com##.vendor-banner-container
 2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
+livejournal.com##div[class$="_banner"]
+livejournal.com##div[class*="_billboard"]
+livejournal.com##div[data-ad-anchor]
 wifigid.ru##div[style="min-height: 250px;"]
+livejournal.com##div[style^="--ad-groove"]
 russianfood.com##img[src*="/images/blg."]
 ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
 ya.ru,yandex.ru,yandex.*##.DirectFeature
 ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
+!
+! livejournal.com soc
+livejournal.com##.aentry-interaction-bar__share
+livejournal.com##.rb-footer__social
+livejournal.com##[aria-label="Поделиться"]
+! livejournal.com an
+livejournal.com##.rb-notices
+livejournal.com##[aria-label="Уведомление об использовании cookie"]
 !
 ! сетевые правила
 ! news
