@@ -1388,7 +1388,10 @@ google-cloud.services,spac.me,spaces.im,spcs.bio,strip2.co,strip2.*,usersporn.co
 ! Советсткий СПОРТ
 sovsport.ru###match-forecasts
 sovsport.ru##.offers-carousel
+sovsport.ru##[aria-label="Бонусы и фрибеты"]
+sovsport.ru##[aria-labelledby*="betting"]
 sovsport.ru##[class*="_sidebar"] > div ~ div[class*="_container"]
+sovsport.ru##[data-bookmakers-rating]
 sovsport.ru##[href*="/promo"]
 sovsport.ru##[href^="https://np.plat.services/"]
 sovsport.ru##a[class*="_btn"][target="_blank"][style*="--button-bg:"]
@@ -1409,6 +1412,7 @@ sovsport.ru##div[class$="_space"]:empty
 sovsport.ru##div[class*="_advertisement"]
 sovsport.ru##div[class*="_bonus"]
 sovsport.ru##div[class*="_headerFlex"] div[class*="_wrapper"]
+sovsport.ru##div[class*="_mainPageContainer"] div[class*="_colLeft"] > [data-bookmakers-rating] ~ section
 sovsport.ru#?#div[class*="_mainPageContent"]:-abp-has(a[href*="/bookmaker"])
 sovsport.ru##div[class*="_matches"] > div[class*="_eventMatch"]
 sovsport.ru#?#div[class*="_menuWrapper"] div[class*="_container"] > div[class*="_item"]:-abp-has(> [class*="_advertisement"])
