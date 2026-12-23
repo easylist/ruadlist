@@ -3,25 +3,9 @@
 !
 ! косметические правила и скриплеты
 ! news
-edersaas.ru,sakha-sire.ru##.ad-block-post
-sakha-sire.ru,yakutia-daily.ru##.dmi-ads
-sakha-sire.ru##.dmi-ads-header
-appstorrent.ru##.plain-wrap-row
-appstorrent.ru##.view-strip
-disk.yandex.*##.public__root:style(padding-right: inherit !important)
-disk.yandex.*##.root_with-right-column:style(--right-column-width: inherit !important)
-disk.yandex.ru,disk.yandex.*##aside[class^="right-column-module__rightColumn-"]
-meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(em > a[href][target="_blank"])
-sports.ru##div[class^="navigation"][class*="banner"]
-yakutia-daily.ru##div[style="min-height: 320px"]
-yandex.*###content-feed
-yandex.*##.content-feed-ssr
-yandex.*##.promo-fab
-yandex.*##div[class^="main-home-"][class$="__wrapper"]
+appstorrent.ru##.item-pane
+appstorrent.ru##.part-inner-row
 !
 ! сетевые правила
 ! news
-/ad-rotator/pause-roll.json
-||net-teaser.com^$third-party
-||yandex.*=globalbar_$document,removeparam=from
-||zimoyzharko.org^$third-party
+||tailvpn.app^$popup,domain=~appstorrent.ru.recidiv
