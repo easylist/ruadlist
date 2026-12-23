@@ -32,7 +32,6 @@ $csp=script-src-attr 'none',domain=eurointegration.com.ua|sportanalytic.com|note
 @@||statika.mpsuadv.ru/scripts/*.js|$script,domain=trychatgpt.ru
 @@||stravers.live^$third-party,subdocument
 @@||stravers.live^$~third-party
-https://*adtech_uid=$~third-party,xmlhttprequest,domain=livejournal.com|olegmakarenko.ru|periskop.su|shakko.ru|shiro-kino.ru|vadimrazumov.ru
 ||captcha-api.yandex.ru^$domain=drive2.ru
 ||eg.ru^$csp=script-src 'self' 'unsafe-eval' https:
 ||gorodche.ru^$csp=script-src 'self' 'unsafe-eval' https:
@@ -122,8 +121,6 @@ sdamgia.ru##[data-name="partial-container"]
 liveinternet.ru##[data-wrapper]
 mail.ru##[href*="https://dzen.ru"]
 vk.com,vk.ru##[id^="post-"] > ._post_content > :only-child
-livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##[role="banner"] > .s-header-extra + div[class]
-livejournal.com#?#a:-abp-has(span:-abp-contains(Реклама))
 pikabu.ru#?#article:-abp-has(> .story__left .story__pin)
 pikabu.ru#?#article:-abp-has(> .story__left > div:not([class]))
 pikabu.ru#?#article:-abp-has(> .story__left > span:first-child)
@@ -525,21 +522,26 @@ liveball.sx,liveball.*#?#.sm-card:-abp-has(> a[target="_blank"])
 ||liveball.*/public/js/dm.min.js
 ||liveball.*/vast$xmlhttprequest
 !
-! мобильная версия livejournal.com
-livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[class$="__inner--custom-width"]
-livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[class*=" false"]
-livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[class*="--hideable"]
-livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[data-banner-place-id]
-! новая версия livejournal.com, временные правила
+! LiveJournal
+livejournal.com##.j-w-adv
+livejournal.com##.j-w-adv-content
 livejournal.com##.layout__rail
+livejournal.com##.lj-recommended
+livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##.pagewide-wrapper
+livejournal.com##.perfluence-banner
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
+livejournal.com##[lj0sale0autoplay0dockable0video0mount]
 livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "][class$="_ad"]
 livejournal.com##div[class*="_ad "][class*="vertical"]
 livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
+! мобильная версия livejournal.com
+livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[class$="__inner--custom-width"]
+livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[class*=" false"]
+livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[class*="--hideable"]
 !
 ! Mail.ru
 ! Общие

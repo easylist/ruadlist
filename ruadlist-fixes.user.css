@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name           RU AdList CSS Fixes
-@version        0.20261222.1156
+@version        0.20261223.1315
 @namespace      ruadlist/ru-adlist-css-fixes
 @homepageURL    https://forums.lanik.us/viewforum.php?f=102
 @supportURL     https://forums.lanik.us/viewforum.php?f=102
@@ -203,7 +203,6 @@
   domain("ixbt.com"),
   domain("ko.com.ua"),
   domain("kv.by"),
-  domain("livejournal.com"),
   domain("mc.today"),
   domain("newstudio.tv"),
   domain("oper.ru"),
@@ -396,7 +395,6 @@
   domain("ixbt.com"),
   domain("ko.com.ua"),
   domain("kv.by"),
-  domain("livejournal.com"),
   domain("mc.today"),
   domain("newstudio.tv"),
   domain("oper.ru"),
@@ -3223,18 +3221,6 @@
     }
 }
 
-@-moz-document
-  domain("livejournal.com"),
-  domain("olegmakarenko.ru"),
-  domain("periskop.su"),
-  domain("shakko.ru"),
-  domain("shiro-kino.ru"),
-  domain("vadimrazumov.ru") {
-    .mdspost > div[class], .s-layout > div[class], header > div[class] {
-        min-height: 0 !important
-    }
-}
-
 @-moz-document domain("liveresult.ru") {
     .main {
         margin-top: 0 !important
@@ -5501,12 +5487,6 @@
     }
     .desktop-layout-with-sidebar__content > div[class][data-tid] {
         width: auto !important
-    }
-}
-
-@-moz-document domain("www.livejournal.com") {
-    .mainpage > div[class] {
-        min-height: 0 !important
     }
 }
 
