@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name           RU AdList CSS Fixes
-@version        0.20261223.1808
+@version        0.20261225.1533
 @namespace      ruadlist/ru-adlist-css-fixes
 @homepageURL    https://forums.lanik.us/viewforum.php?f=102
 @supportURL     https://forums.lanik.us/viewforum.php?f=102
@@ -3623,6 +3623,14 @@
 @-moz-document domain("movieshok.ru") {
     .wrapp_content {
         margin-top: 0 !important
+    }
+}
+
+@-moz-document domain("mt.today") {
+    a[href*="wildberries.ru/"] {
+        pointer-events: none !important;
+        text-decoration: none !important;
+        color: inherit !important
     }
 }
 
