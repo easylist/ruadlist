@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: RU AdList: Counters
-! Last modified: Wed, 23 Dec 2026 10:24:55 +0000
+! Last modified: Fri, 25 Dec 2026 13:05:06 +0000
 ! Expires: 1 days (фильтр обновляется автоматически каждые 24 часа)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1791,6 +1791,11 @@ $document,removeparam=t,domain=dzen.ru|sportsdzen.ru
 $document,removeparam=tail_polnotekst_quota,domain=dzen.ru|sportsdzen.ru
 $document,removeparam=tst,domain=dzen.ru|sportsdzen.ru
 $document,removeparam=tt,domain=dzen.ru|sportsdzen.ru
+!
+! GitHub
+||github.com^$document,removeparam=email_source
+||github.com^$document,removeparam=email_token
+||github.com^$document,removeparam=notification_id
 !
 ! Google search
 ||www.google.*/search?$removeparam=aqs

@@ -19,4 +19,7 @@ wildberries.ru,wildberries.*##div[class*="-bnr"]
 ! сетевые правила
 ! news
 ||freeradio.com.ua/wp-content/*.cta-popup.min.
+||github.com^$document,removeparam=email_source
+||github.com^$document,removeparam=email_token
+||github.com^$document,removeparam=notification_id
 ||tailvpn.app^$popup,domain=~appstorrent.ru.recidiv
