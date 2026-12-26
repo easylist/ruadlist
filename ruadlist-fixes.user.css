@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name           RU AdList CSS Fixes
-@version        0.20261225.1533
+@version        0.20261226.1319
 @namespace      ruadlist/ru-adlist-css-fixes
 @homepageURL    https://forums.lanik.us/viewforum.php?f=102
 @supportURL     https://forums.lanik.us/viewforum.php?f=102
@@ -129,6 +129,15 @@
     }
     .out__inner > header {
         visibility: inherit !important
+    }
+}
+
+@-moz-document domain("24tv.ua") {
+    html.cdk-global-scrollblock .cdk-overlay-container {
+        display: none !important
+    }
+    html.cdk-global-scrollblock {
+        overflow: auto !important
     }
 }
 
