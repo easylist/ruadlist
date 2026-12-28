@@ -6,6 +6,7 @@
 appstorrent.ru###GroupButton > div > a[target="_blank"]
 appstorrent.ru###OlderVersions > div > a[target="_blank"]
 vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
+uchi.ru##+js(json-prune-fetch-response, otvety_top_banner otvety_side_banners)
 rbc.ua##+js(remove-node-text, script, "Shadow)
 lenta.news,lenta.ru##._branded
 tvzavr.ru##.ablock-container
@@ -26,6 +27,7 @@ finposter.com.ua##[data-block="inline-credit"]
 finposter.com.ua##[data-block="sidebar-credits"]
 www.ixbt.com##[data-testid="home-grid-news-column"] div[class*=":empty"]
 kinozal.cloudns.nz,kinozal.guru,kinozal.me,kinozal.tv,kinozaltv.life##a[href*="-banner"]
+uchi.ru##a[href*="clck.ru"]
 mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text-decoration: none !important; color: inherit !important)
 appstorrent.ru##article > .right > div > a[target="_blank"]
 obozrevatel.com##body:style(overflow: auto !important)
