@@ -3,59 +3,12 @@
 !
 ! косметические правила и скриплеты
 ! news
+vk.ru#?##spa_layout_content > div[style="z-index: 1100;"]:-abp-has(h2 > span + span)
 kutv.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, filterAndSortMediaOptions)
 ku66.ru##[data-ad-load-state]
 ku66.ru##div[class*="hidden"] > .relative.block
-!
-appstorrent.ru###GroupButton > div > a[target="_blank"]
-appstorrent.ru###OlderVersions > div > a[target="_blank"]
-vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
-uchi.ru##+js(json-prune-fetch-response, otvety_top_banner otvety_side_banners)
-rbc.ua##+js(remove-node-text, script, "Shadow)
-lenta.news,lenta.ru##._branded
-tvzavr.ru##.ablock-container
-kinoafisha.info##.bottomVideoSlot
-tribuna.com##.card__bookie-widget
-finposter.com.ua##.hero-deco
-finposter.com.ua##.hv-offers
-www.ixbt.com##.ixc-news-list [class*=":empty"]
-sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
-prostomob.com##.mgid-ad-wrapper
-uaserials.com##.noads-btn
-prostomob.com##.post-after-content-ads
-prostomob.com##.rcv-ad-wrapper
-kosht.media##.rek
-segodnya.co.il##[aria-label^="Реклама"]
-finposter.com.ua##[data-block="inline-credit"]
-finposter.com.ua##[data-block="sidebar-credits"]
-www.ixbt.com##[data-testid="home-grid-news-column"] div[class*=":empty"]
-sports.ru##[match-id][app-props-facade]
-kinozal.cloudns.nz,kinozal.guru,kinozal.me,kinozal.tv,kinozaltv.life##a[href*="-banner"]
-uchi.ru##a[href*="clck.ru"]
-mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text-decoration: none !important; color: inherit !important)
-appstorrent.ru##article > .right > div > a[target="_blank"]
-obozrevatel.com##body:style(overflow: auto !important)
-rutube.ru##div[class*="home-promo-animation-module_"]
-lenta.news,lenta.ru##div[class*="magnit-widget"]
-www.kinopoisk.ru##div[class*="styles_watchingWithBenefits"]
-itnet.com.ua#?#div[class^="r"]:-abp-has(> div[id]:empty:only-child)
-itnet.com.ua##div[id^="phoenix"]
-www.kinopoisk.ru##div[style^="--integration-brand-color:"]
-24tv.ua##html.cdk-global-scrollblock .cdk-overlay-container
-24tv.ua##html.cdk-global-scrollblock:style(overflow: auto !important)
-pornolab.net,pornolab.*##.vsexshop-banner
-wildberries.ru,wildberries.*##div[class*="-bnr"]
-yandex.ru,yandex.*##.sidebar-view__panel .card-placeholder-view
 !
 ! сетевые правила
 ! news
 ||ku66.ru/api/ads/
 ||ku66.ru/uploads/ads/
-!
-||alfapartners.tech^$third-party
-||freeradio.com.ua/wp-content/*.cta-popup.min.
-||github.com^$document,removeparam=email_source
-||github.com^$document,removeparam=email_token
-||github.com^$document,removeparam=notification_id
-||tailvpn.app^$popup,domain=~appstorrent.ru.recidiv
-||ya.*/adfox/$third-party
