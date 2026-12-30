@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name           RU AdList CSS Fixes
-@version        0.20261228.50
+@version        0.20261230.1141
 @namespace      ruadlist/ru-adlist-css-fixes
 @homepageURL    https://forums.lanik.us/viewforum.php?f=102
 @supportURL     https://forums.lanik.us/viewforum.php?f=102
@@ -5415,7 +5415,10 @@
 }
 
 @-moz-document domain("www.ixbt.com") {
-    html:not(.dark) > body {
+    html[data-design="classic"] > body {
+        background-color: #ffffff !important
+    }
+    html:not([data-design="classic"]) > body {
         background-color: inherit !important
     }
     #page-wrapper {
